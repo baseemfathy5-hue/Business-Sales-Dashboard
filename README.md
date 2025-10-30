@@ -4,6 +4,9 @@ An interactive Power BI dashboard analyzing business sales performance using Mic
 The report highlights total sales, profit, cost, orders, and trends by date, product, country, and customer segment.
 
 ---
+## 📷 Dashboard Preview
+
+![Business Sales Dashboard](Business%20sales%20dachboard.PNG)
 
 ## 🚀 Overview
 This dashboard provides insights into:
